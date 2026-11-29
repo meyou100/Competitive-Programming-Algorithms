@@ -22,7 +22,7 @@ class BIT:
 
     def set(self, idx: int, x: int) -> None:
         """Sets the element at idx to x"""
-        self.update(idx, self.g(self.query(idx, idx + 1), x))
+        self.update(idx, self.g(x, self.query(idx, idx + 1)))
 
     def _prefix(self, end: int) -> int:
         """Calc f on the range [0, end)"""
