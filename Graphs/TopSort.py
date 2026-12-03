@@ -23,4 +23,4 @@ def kahn(n: int, adj: List[List[int]]) -> List[int]:
             if not indeg[v]:
                 queue.append(v)
 
-    return out #if len(out) == n else [] #fewer than n nodes means a cycle
+    return out if len(out) == n else [] #fewer than n nodes means a cycle
